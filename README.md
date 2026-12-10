@@ -1,3 +1,3 @@
 O método GET é utilizado para buscar e consultar publicações na API, enquanto o método POST é utilizado para enviar uma nova publicação. Para buscar os dados, foi utilizada a rota https://jsonplaceholder.typicode.com/posts?_limit=10, que retorna uma lista com 10 publicações em formato JSON. Para enviar uma nova publicação, foi utilizada a rota https://jsonplaceholder.typicode.com/posts, por meio do método POST, enviando os dados do formulário, como autor, título e conteúdo. A API retorna uma resposta confirmando o recebimento dos dados e incluindo um ID para a publicação, mas, por ser uma API de testes, essa publicação não fica salva permanentemente.
 
-<img src="imagem.png" />
+<img src="src/assets/imagem.png" />
